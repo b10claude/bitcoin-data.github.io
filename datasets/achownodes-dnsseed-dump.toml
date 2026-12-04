@@ -15,12 +15,12 @@ single live snapshot from one vantage point, without history.
 
 [[links]]
 type = "website"
-url = "https://mainnet.achownodes.xyz/"
+url = "https://mainnet.achownodes.org/"
 
 [[links]]
 type = "download"
 label = "seeds.txt.gz"
-url = "https://mainnet.achownodes.xyz/seeds.txt.gz"
+url = "https://mainnet.achownodes.org/seeds.txt.gz"
 
 [[links]]
 type = "repository"
