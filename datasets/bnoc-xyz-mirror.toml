@@ -1,0 +1,40 @@
+name = "Bitcoin Network Operations Collective forum mirror"
+category = "p2p-network"
+tags = ["archive", "forks", "forum", "p2p"]
+format = ["json", "text"]
+author = "bitcoin-data"
+license = "Not specified; the forum posts belong to their authors"
+period_start = "2025-10-12"
+period_open = true
+description = """
+An archive of the Bitcoin Network Operations Collective forum, with one JSON
+file per post as the Discourse API returns it, per-topic metadata JSON, each
+topic as Markdown, and the uploaded images. A scheduled GitHub Actions job
+fetches posts with the discourse-archive tool and publishes a browsable
+mirror. Useful for offline search of network observation reports; it is an
+unofficial mirror, and the license of the posts is not stated.
+"""
+
+[[links]]
+type = "repository"
+url = "https://github.com/bitcoin-data/bnoc.xyz-mirror"
+
+[[links]]
+type = "website"
+label = "Browsable mirror"
+url = "https://bitcoin-data.github.io/bnoc.xyz-mirror/"
+
+[[links]]
+type = "download"
+label = "archive directory (posts, topics, rendered-topics, uploads)"
+url = "https://github.com/bitcoin-data/bnoc.xyz-mirror/tree/master/archive"
+
+[[links]]
+type = "other"
+label = "bnoc.xyz forum"
+url = "https://bnoc.xyz/"
+
+[[links]]
+type = "other"
+label = "discourse-archive (archiver and renderer)"
+url = "https://github.com/0xB10C/discourse-archive"
