@@ -1,0 +1,40 @@
+name = "Delving Bitcoin forum mirror"
+category = "development"
+tags = ["archive", "consensus", "forum", "mempool"]
+format = ["json", "text"]
+author = "bitcoin-data"
+license = "Not specified; the forum posts belong to their authors"
+period_start = "2022-08-24"
+period_open = true
+description = """
+An archive of the Delving Bitcoin forum, with one JSON file per post as the
+Discourse API returns it, per-topic metadata JSON, each topic as Markdown, and
+the uploaded images. A scheduled GitHub Actions job fetches posts with the
+discourse-archive tool and publishes a browsable mirror. Useful for offline
+search and text analysis of protocol discussion; it is an unofficial mirror,
+and the license of the posts is not stated.
+"""
+
+[[links]]
+type = "repository"
+url = "https://github.com/bitcoin-data/delvingbitcoin.org-mirror"
+
+[[links]]
+type = "website"
+label = "Browsable mirror"
+url = "https://bitcoin-data.github.io/delvingbitcoin.org-mirror/"
+
+[[links]]
+type = "download"
+label = "archive directory (posts, topics, rendered-topics, uploads)"
+url = "https://github.com/bitcoin-data/delvingbitcoin.org-mirror/tree/master/archive"
+
+[[links]]
+type = "other"
+label = "delvingbitcoin.org forum"
+url = "https://delvingbitcoin.org/"
+
+[[links]]
+type = "other"
+label = "discourse-archive (archiver and renderer)"
+url = "https://github.com/0xB10C/discourse-archive"
