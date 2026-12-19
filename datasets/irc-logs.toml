@@ -1,0 +1,35 @@
+name = "Bitcoin development IRC logs"
+category = "development"
+tags = ["bitcoin-core", "chat-logs", "history", "irc"]
+format = ["text"]
+author = "bitcoin-data"
+license = "Not specified; message text belongs to the channel participants"
+period_start = "2010-09-22"
+period_open = true
+description = """
+Plain text logs of Bitcoin development IRC channels, one file per channel and
+UTC day, with one line per message, action, topic change or kick. The
+bitcoin-data project combines the public archives at gnusha.org,
+erisian.com.au and buildingbitcoin.org and publishes them with a static site
+that has full-text search. Useful for tracing how a change was discussed; spam
+is kept in the files, and some lines have only minute precision.
+"""
+
+[[links]]
+type = "repository"
+url = "https://github.com/bitcoin-data/irc-logs"
+
+[[links]]
+type = "website"
+label = "Log viewer with search"
+url = "https://bitcoin-data.github.io/irc-logs/"
+
+[[links]]
+type = "download"
+label = "logs directory (one subdirectory per channel)"
+url = "https://github.com/bitcoin-data/irc-logs/tree/main/logs"
+
+[[links]]
+type = "documentation"
+label = "README (log format, sources, spam classification)"
+url = "https://github.com/bitcoin-data/irc-logs/blob/main/README.md"
