@@ -1,0 +1,46 @@
+name = "Bitcoin transaction corpus"
+category = "transactions"
+tags = ["bitcoin-core", "mainnet", "mempool", "propagation", "timestamps", "transactions"]
+format = ["binary"]
+author = "Rusty Russell"
+license = "BSD-MIT (stated in the README; no license file)"
+period_start = "2015-04-15"
+period_end = "2015-04-21"
+description = """
+XZ-compressed binary dumps of 40-byte records, each a timestamp, record type,
+block height and txid, marking either a transaction entering a node's mempool
+or how a new block's transactions compare with that mempool. Rusty Russell
+collected them from four patched Bitcoin Core nodes in San Francisco,
+Singapore and Adelaide. Useful for simulating block relay and comparing
+mempools across nodes; only txids are stored, so transaction contents need a
+full node.
+"""
+
+[[links]]
+type = "repository"
+url = "https://github.com/rustyrussell/bitcoin-corpus"
+
+[[links]]
+type = "download"
+label = "au.xz (Adelaide node)"
+url = "https://github.com/rustyrussell/bitcoin-corpus/raw/master/au.xz"
+
+[[links]]
+type = "download"
+label = "sf.xz (San Francisco node)"
+url = "https://github.com/rustyrussell/bitcoin-corpus/raw/master/sf.xz"
+
+[[links]]
+type = "download"
+label = "sf-rn.xz (San Francisco node with RelayNode)"
+url = "https://github.com/rustyrussell/bitcoin-corpus/raw/master/sf-rn.xz"
+
+[[links]]
+type = "download"
+label = "sg.xz (Singapore node)"
+url = "https://github.com/rustyrussell/bitcoin-corpus/raw/master/sg.xz"
+
+[[links]]
+type = "documentation"
+label = "bitcoin-corpus.h (record layout)"
+url = "https://github.com/rustyrussell/bitcoin-corpus/blob/master/bitcoin-corpus.h"
