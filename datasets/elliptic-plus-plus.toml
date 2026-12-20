@@ -1,0 +1,34 @@
+name = "Elliptic++"
+category = "transactions"
+tags = ["addresses", "forensics", "machine-learning", "mainnet", "transactions"]
+format = ["csv"]
+author = "Youssef Elmougy and Ling Liu (Georgia Institute of Technology)"
+license = "Not specified"
+description = """
+An extension of the Elliptic data set as CSV files: the transaction graph with
+features and class labels, plus wallet addresses with per-address features,
+illicit, licit or unknown labels, and address-to-transaction edge lists.
+Researchers at Georgia Tech added the addresses involved in the Elliptic
+transactions and published it with tutorial notebooks. Useful as a benchmark
+for detecting illicit addresses; transaction ids stay anonymised and time is
+only a step number.
+"""
+
+[[links]]
+type = "repository"
+url = "https://github.com/git-disl/EllipticPlusPlus"
+
+[[links]]
+type = "download"
+label = "Google Drive folder with the CSV files"
+url = "https://drive.google.com/drive/folders/1MRPXz79Lu_JGLlJ21MDfML44dKN9R08l"
+
+[[links]]
+type = "paper"
+label = "Demystifying Fraudulent Transactions and Illicit Nodes in the Bitcoin Network for Financial Forensics (KDD 2023)"
+url = "https://doi.org/10.1145/3580305.3599803"
+
+[[links]]
+type = "paper"
+label = "arXiv version"
+url = "https://arxiv.org/abs/2306.06108"
