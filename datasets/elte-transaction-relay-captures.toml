@@ -1,0 +1,53 @@
+name = "Transaction relay captures (Juhász et al.)"
+category = "p2p-network"
+tags = ["p2p", "transactions", "propagation", "privacy", "timestamps", "mainnet"]
+format = ["csv"]
+author = "Péter L. Juhász, József Stéger, Dániel Kondor and Gábor Vattay (Eötvös Loránd University)"
+license = "Not specified"
+doi = "10.6084/m9.figshare.7297382"
+period_start = "2013-10-14"
+period_end = "2013-12-20"
+description = """
+Zipped CSV tables from a relay measurement: one row per received transaction
+message with a masked sender IP, a Unix timestamp, a transaction id and the
+recording monitor, plus tables linking ids to addresses, users and inferred IP
+pairings. More than a hundred modified Bitcoin clients on PlanetLab recorded
+them for Eötvös Loránd University researchers. Useful for studying origin
+inference; IPs, addresses and transactions are numeric ids that cannot be
+joined with the blockchain.
+"""
+
+[[links]]
+type = "website"
+label = "figshare project"
+url = "https://figshare.com/projects/A_Bayesian_Approach_to_Identify_Bitcoin_Users/56387"
+
+[[links]]
+type = "download"
+label = "s1_recorded_data.zip (capture dataset)"
+url = "https://ndownloader.figshare.com/files/13481639"
+
+[[links]]
+type = "download"
+label = "s2_addresses.zip (address lookups)"
+url = "https://ndownloader.figshare.com/files/13481594"
+
+[[links]]
+type = "download"
+label = "s3_user_grouping.zip"
+url = "https://ndownloader.figshare.com/files/13481570"
+
+[[links]]
+type = "download"
+label = "s4_accepted_pairings.zip"
+url = "https://ndownloader.figshare.com/files/13481549"
+
+[[links]]
+type = "download"
+label = "s5_identified_transactions.zip"
+url = "https://ndownloader.figshare.com/files/13481543"
+
+[[links]]
+type = "paper"
+label = "A Bayesian approach to identify Bitcoin users (PLOS ONE)"
+url = "https://doi.org/10.1371/journal.pone.0207000"
