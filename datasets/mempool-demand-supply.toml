@@ -1,0 +1,37 @@
+name = "Mempool demand and block supply snapshots"
+category = "transactions"
+tags = ["mempool", "fees", "blocks", "transactions", "mainnet"]
+format = ["csv"]
+author = "Juan Jesús Rico-Peña"
+license = "Not specified (data), MIT (code)"
+doi = "10.6084/m9.figshare.24183288"
+period_start = "2021-10-12"
+period_end = "2023-07-01"
+description = """
+CSV snapshots of a node's mempool taken just before a new block, one row per
+transaction with txid, fee, size and weight, plus daily files with one row per
+block giving its hash, total fees, size and time. A researcher exported them
+from a local Bitcoin node with a small Go tool. Useful for studying demand for
+block space and the fee market; snapshots are irregular and cover scattered
+days only.
+"""
+
+[[links]]
+type = "download"
+label = "Demand CSV from Bitcoin mempool (figshare)"
+url = "https://figshare.com/articles/dataset/Demand_CSV_from_Bitcoin_mempool/24183288"
+
+[[links]]
+type = "download"
+label = "Supply CSV from Bitcoin mempool (figshare)"
+url = "https://figshare.com/articles/dataset/Supply_CSV_from_Bitcoin_mempool/24190272"
+
+[[links]]
+type = "other"
+label = "TxDemandSupply-BTC source code (figshare)"
+url = "https://doi.org/10.6084/m9.figshare.24190251"
+
+[[links]]
+type = "paper"
+label = "Transactions Market in Bitcoin: Empirical Analysis of the Demand and Supply Block Space Curves"
+url = "https://doi.org/10.1007/s10614-024-10775-2"
